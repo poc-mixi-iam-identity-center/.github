@@ -2,7 +2,8 @@
 
 poc-mixi-iam-identity-center は、AWS IAM Identity Center の設定を Infrastructure as Code で管理するための GitHub Organization です。
 
-※ `poc-` というprefixがついてますが、検証用というわけではなく、本番運用されています。
+※ `poc-` というprefixがついてますが、検証用というわけではなく、本番運用されています。<br>
+※ この poc は "Provisioning Operations Core" の略です。
 
 ## Repository
 
